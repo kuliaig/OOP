@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"org.example","l":"Attempt"},{"p":"org.example","l":"ControlType","k":"9"},{"p":"org.example","l":"Discipline"},{"p":"org.example","l":"EducationType","k":"9"},{"p":"org.example","l":"GradeBook"},{"p":"org.example","l":"Mark","k":"9"}];updateSearchResults();
