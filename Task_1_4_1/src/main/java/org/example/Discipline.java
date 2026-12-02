@@ -35,13 +35,13 @@ public class Discipline {
 
     /**
      * Добавить результат контроля
-     * (если существует, заменяется новым).+
+     * (если существует, заменяется новым).
      *
      * @param newAttempt результат
      */
     public void addAttempt(Attempt newAttempt, int currentSemester) {
-        if (newAttempt.getSemester() < 1 ||
-                newAttempt.getSemester() > currentSemester) {
+        if (newAttempt.getSemester() < 1
+                || newAttempt.getSemester() > currentSemester) {
             throw new IllegalArgumentException(
                     "Некорректный номер семестра"
             );

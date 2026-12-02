@@ -10,6 +10,14 @@ public class Attempt {
     private final boolean creditResult;
     private final boolean retake;
 
+    /**
+     * Конструктор для оценки.
+     *
+     * @param semester семестер
+     * @param controlType тип контроля
+     * @param mark оценка
+     * @param retake пересдача
+     */
     public Attempt(int semester, ControlType controlType,
                    Mark mark, boolean retake) {
         if (semester < 1 || semester > 8) {
@@ -34,6 +42,14 @@ public class Attempt {
         this.retake = retake;
     }
 
+    /**
+     * Конструктор для зачета.
+     *
+     * @param semester семестер
+     * @param controlType тип контроля
+     * @param creditResult результат зачета
+     * @param retake пересдача
+     */
     public Attempt(int semester, ControlType controlType,
                    boolean creditResult, boolean retake) {
         if (semester < 1 || semester > 8) {
@@ -90,7 +106,7 @@ public class Attempt {
     }
 
     /**
-     * Пересдача?
+     * Была ли пересдача.
      *
      * @return true если да
      */

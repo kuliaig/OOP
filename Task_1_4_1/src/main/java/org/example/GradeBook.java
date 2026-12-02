@@ -14,6 +14,13 @@ public class GradeBook {
 
     private Mark qualificationWorkMark;
 
+    /**
+     * Конструктор.
+     *
+     * @param educationType тип обучения
+     * @param currentSemester текущий семестр
+     * @param totalDiplomaMarks общее количество оценок за обучение
+     */
     public GradeBook(EducationType educationType, int currentSemester,
                      int totalDiplomaMarks) {
         if (currentSemester < 1 || currentSemester > 8) {
@@ -100,7 +107,7 @@ public class GradeBook {
             return 0;
         }
 
-        return (double) summa /count;
+        return (double) summa / count;
     }
 
     /**
@@ -117,23 +124,23 @@ public class GradeBook {
         for (Discipline discipline : disciplines) {
             for (Attempt attempt : discipline.getAttempts()) {
                 int attemptSem = attempt.getSemester();
-                if (attemptSem >= currentSemester - 2 &&
-                        attemptSem < currentSemester) {
+                if (attemptSem >= currentSemester - 2
+                        && attemptSem < currentSemester) {
                     ControlType attemptControlType = attempt.getControlType();
 
-                    if (attemptControlType == ControlType.CREDIT &&
-                            !attempt.isCreditPassed()) {
+                    if (attemptControlType == ControlType.CREDIT
+                            && !attempt.isCreditPassed()) {
                         return false;
                     }
 
-                    if (attemptControlType == ControlType.EXAM &&
-                            (attempt.getMark() == Mark.SATISFACTORY ||
-                                    attempt.getMark() == Mark.UNSATISFACTORY)) {
+                    if (attemptControlType == ControlType.EXAM
+                            && (attempt.getMark() == Mark.SATISFACTORY
+                            || attempt.getMark() == Mark.UNSATISFACTORY)) {
                         return false;
                     }
 
-                    if (attemptControlType == ControlType.DIF_CREDIT &&
-                            attempt.getMark() == Mark.UNSATISFACTORY) {
+                    if (attemptControlType == ControlType.DIF_CREDIT
+                            && attempt.getMark() == Mark.UNSATISFACTORY) {
                         return false;
                     }
                 }
@@ -150,8 +157,8 @@ public class GradeBook {
      * @return true если возможность есть
      */
     public boolean possibilityRedDiploma() {
-        if (qualificationWorkMark != null &&
-                qualificationWorkMark != Mark.EXCELLENT) {
+        if (qualificationWorkMark != null
+                && qualificationWorkMark != Mark.EXCELLENT) {
             return false;
         }
 
@@ -159,8 +166,8 @@ public class GradeBook {
             Attempt lastAttempt = null;
 
             for (Attempt attempt : discipline.getAttempts()) {
-                if (lastAttempt == null ||
-                        attempt.getSemester() > lastAttempt.getSemester()) {
+                if (lastAttempt == null
+                        || attempt.getSemester() > lastAttempt.getSemester()) {
                     lastAttempt = attempt;
                 }
             }
@@ -171,15 +178,15 @@ public class GradeBook {
 
             ControlType type = lastAttempt.getControlType();
 
-            if (type == ControlType.CREDIT &&
-                    !lastAttempt.isCreditPassed()) {
+            if (type == ControlType.CREDIT
+                    && !lastAttempt.isCreditPassed()) {
                 return false;
             }
 
-            if ((type == ControlType.EXAM ||
-                    type == ControlType.DIF_CREDIT) &&
-                    (lastAttempt.getMark() == Mark.SATISFACTORY ||
-                            lastAttempt.getMark() == Mark.UNSATISFACTORY)) {
+            if ((type == ControlType.EXAM
+                    || type == ControlType.DIF_CREDIT)
+                    && (lastAttempt.getMark() == Mark.SATISFACTORY
+                    || lastAttempt.getMark() == Mark.UNSATISFACTORY)) {
                 return false;
             }
         }
@@ -191,7 +198,8 @@ public class GradeBook {
 
         if (marksCount > totalDiplomaMarks) {
             throw new IllegalStateException(
-                    "Количество оценок, добавленных в зачетку, превышает необходимое итоговое количество оценок"
+                    "Количество оценок, добавленных в зачетку,"
+                    + " превышает необходимое итоговое количество оценок"
             );
         }
 
@@ -208,8 +216,8 @@ public class GradeBook {
      * @return true если возможность есть
      */
     public boolean possibilityHighScholarship() {
-        if (educationType != EducationType.BUDGET ||
-                currentSemester == 1) {
+        if (educationType != EducationType.BUDGET
+                || currentSemester == 1) {
             return false;
         }
 
@@ -223,14 +231,14 @@ public class GradeBook {
                         return false;
                     }
 
-                    if (attemptControlType == ControlType.CREDIT &&
-                            !attempt.isCreditPassed()) {
+                    if (attemptControlType == ControlType.CREDIT
+                            && !attempt.isCreditPassed()) {
                         return false;
                     }
 
-                    if ((attemptControlType == ControlType.EXAM ||
-                            attemptControlType == ControlType.DIF_CREDIT) &&
-                            attempt.getMark() != Mark.EXCELLENT) {
+                    if ((attemptControlType == ControlType.EXAM
+                            || attemptControlType == ControlType.DIF_CREDIT)
+                            && attempt.getMark() != Mark.EXCELLENT) {
                         return false;
                     }
                 }
@@ -248,8 +256,8 @@ public class GradeBook {
             for (Attempt attempt : discipline.getAttempts()) {
                 ControlType type = attempt.getControlType();
 
-                if (type == ControlType.EXAM ||
-                        type == ControlType.DIF_CREDIT) {
+                if (type == ControlType.EXAM
+                        || type == ControlType.DIF_CREDIT) {
                     marksCount++;
 
                     if (attempt.getMark() == Mark.EXCELLENT) {
