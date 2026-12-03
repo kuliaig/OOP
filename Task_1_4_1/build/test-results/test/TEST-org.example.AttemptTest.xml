@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.AttemptTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-02T11:08:01.967Z" hostname="COFFEECOW" time="0.218">
+  <properties/>
+  <testcase name="testExamAttempt()" classname="org.example.AttemptTest" time="0.065"/>
+  <testcase name="[1] 0" classname="org.example.AttemptTest" time="0.015"/>
+  <testcase name="[2] 9" classname="org.example.AttemptTest" time="0.001"/>
+  <testcase name="[3] -1" classname="org.example.AttemptTest" time="0.001"/>
+  <testcase name="[4] 10" classname="org.example.AttemptTest" time="0.001"/>
+  <testcase name="testFailedCreditAttempt()" classname="org.example.AttemptTest" time="0.002"/>
+  <testcase name="testCreditCannotHaveMarkConstructor()" classname="org.example.AttemptTest" time="0.002"/>
+  <testcase name="testCreditAttempt()" classname="org.example.AttemptTest" time="0.004"/>
+  <testcase name="testDiffCreditAttempt()" classname="org.example.AttemptTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
