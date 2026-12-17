@@ -121,11 +121,11 @@ class TextTest {
 
     @ParameterizedTest
     @CsvSource({
-            "Text",
-            "Bold",
-            "Italicized",
-            "Strikethrough",
-            "SingleLine"
+        "Text",
+        "Bold",
+        "Italicized",
+        "Strikethrough",
+        "SingleLine"
     })
     void testIsBlock(String style) {
         Text text = switch (style) {

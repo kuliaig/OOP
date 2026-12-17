@@ -105,16 +105,6 @@ public class Task extends Element {
         }
 
         /**
-         * Добавляет выполненный пункт.
-         *
-         * @param values элементы пункта
-         * @return текущий билдер
-         */
-        public Builder addCheckedElement(Object... values) {
-            return addElement(true, values);
-        }
-
-        /**
          * Добавляет пункт с указанным состоянием.
          *
          * @param checked выполнена ли задача
@@ -149,6 +139,16 @@ public class Task extends Element {
             current.items.add(new TaskItemBuilder(elements, checked));
 
             return this;
+        }
+
+        /**
+         * Добавляет выполненный пункт.
+         *
+         * @param values элементы пункта
+         * @return текущий билдер
+         */
+        public Builder addCheckedElement(Object... values) {
+            return addElement(true, values);
         }
 
         /**

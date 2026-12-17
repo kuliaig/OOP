@@ -27,9 +27,9 @@ public class Table extends Element {
     }
 
     /**
-     * Создает билдер.
+     * Создаёт билдер таблицы.
      *
-     * @return билдер
+     * @return новый билдер
      */
     public static Builder builder() {
         return new Builder();
@@ -104,12 +104,21 @@ public class Table extends Element {
         return Objects.hash(alignments, rows, rowLimit);
     }
 
+    /**
+     * Билдер таблицы.
+     */
     public static class Builder {
 
         private final List<String> alignments = new ArrayList<>();
         private final List<List<Element>> rows = new ArrayList<>();
         private int rowLimit = 0;
 
+        /**
+         * Задаёт выравнивания столбцов.
+         *
+         * @param alignments выравнивания
+         * @return текущий билдер
+         */
         public Builder withAlignments(String... alignments) {
             this.alignments.clear();
 
@@ -124,6 +133,12 @@ public class Table extends Element {
             return this;
         }
 
+        /**
+         * Задаёт максимальное количество строк.
+         *
+         * @param rowLimit максимум строк (0 — без ограничения)
+         * @return текущий билдер
+         */
         public Builder withRowLimit(int rowLimit) {
             if (rowLimit < 0) {
                 throw new IllegalArgumentException(
@@ -135,6 +150,12 @@ public class Table extends Element {
             return this;
         }
 
+        /**
+         * Добавляет строку.
+         *
+         * @param values ячейки строки
+         * @return текущий билдер
+         */
         public Builder addRow(Object... values) {
             if (values == null || values.length == 0) {
                 throw new IllegalArgumentException(
@@ -162,6 +183,11 @@ public class Table extends Element {
             return this;
         }
 
+        /**
+         * Создаёт таблицу.
+         *
+         * @return готовая таблица
+         */
         public Table build() {
             List<List<Element>> limitedRows = rows;
 
