@@ -26,10 +26,10 @@ class TextTest {
 
     @ParameterizedTest
     @CsvSource({
-            "Bold, '**Hello**'",
-            "Italicized, '*Hello*'",
-            "Strikethrough, '~~Hello~~'",
-            "SingleLine, '`Hello`'"
+        "Bold, '**Hello**'",
+        "Italicized, '*Hello*'",
+        "Strikethrough, '~~Hello~~'",
+        "SingleLine, '`Hello`'"
     })
     void testFormattingToMarkdown(String style, String expected) {
         Text text = switch (style) {

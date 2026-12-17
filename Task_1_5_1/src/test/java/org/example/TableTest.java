@@ -19,10 +19,10 @@ class TableTest {
                 .build();
 
         assertEquals(
-                "| Index | Random |\n" +
-                        "| -----:| ------ |\n" +
-                        "| 1 | 2 |\n" +
-                        "| 3 | 4 |",
+                "| Index | Random |\n"
+                        + "| -----:| ------ |\n"
+                        + "| 1 | 2 |\n"
+                        + "| 3 | 4 |",
                 table.toMarkdown()
         );
     }
@@ -41,13 +41,13 @@ class TableTest {
         builder.addRow(5, 3);
 
         assertEquals(
-                "| Index | Random |\n" +
-                        "| -----:| ------ |\n" +
-                        "| 1 | **8** |\n" +
-                        "| 2 | 2 |\n" +
-                        "| 3 | 3 |\n" +
-                        "| 4 | **6** |\n" +
-                        "| 5 | 3 |",
+                "| Index | Random |\n"
+                        + "| -----:| ------ |\n"
+                        + "| 1 | **8** |\n"
+                        + "| 2 | 2 |\n"
+                        + "| 3 | 3 |\n"
+                        + "| 4 | **6** |\n"
+                        + "| 5 | 3 |",
                 builder.build().toMarkdown()
         );
     }
@@ -61,9 +61,9 @@ class TableTest {
                 .build();
 
         assertEquals(
-                "| A |\n" +
-                        "| :-----: |\n" +
-                        "| 1 |",
+                "| A |\n"
+                        + "| :-----: |\n"
+                        + "| 1 |",
                 table.toMarkdown()
         );
     }
@@ -77,9 +77,9 @@ class TableTest {
                 .build();
 
         assertEquals(
-                "| A |\n" +
-                        "| ------ |\n" +
-                        "| 1 |",
+                "| A |\n"
+                        + "| ------ |\n"
+                        + "| 1 |",
                 table.toMarkdown()
         );
     }
@@ -96,9 +96,9 @@ class TableTest {
                 .build();
 
         assertEquals(
-                "| A |\n" +
-                        "| ------ |\n" +
-                        "| 1 |",
+                "| A |\n"
+                        + "| ------ |\n"
+                        + "| 1 |",
                 table.toMarkdown()
         );
     }
@@ -115,11 +115,11 @@ class TableTest {
                 .build();
 
         assertEquals(
-                "| A |\n" +
-                        "| ------ |\n" +
-                        "| 1 |\n" +
-                        "| 2 |\n" +
-                        "| 3 |",
+                "| A |\n"
+                        + "| ------ |\n"
+                        + "| 1 |\n"
+                        + "| 2 |\n"
+                        + "| 3 |",
                 table.toMarkdown()
         );
     }
@@ -172,9 +172,9 @@ class TableTest {
                 .build();
 
         assertEquals(
-                "| A | B |\n" +
-                        "| ------ | ------ |\n" +
-                        "| 1 |  |",
+                "| A | B |\n"
+                        + "| ------ | ------ |\n"
+                        + "| 1 |  |",
                 table.toMarkdown()
         );
     }

@@ -79,10 +79,10 @@ class ListMarkdownTest {
                 .build();
 
         assertEquals(
-                "- Fruits\n" +
-                        "  - Apple\n" +
-                        "  - Orange\n" +
-                        "- Vegetables",
+                "- Fruits\n"
+                        + "  - Apple\n"
+                        + "  - Orange\n"
+                        + "- Vegetables",
                 list.toMarkdown()
         );
     }
@@ -100,9 +100,9 @@ class ListMarkdownTest {
                 .build();
 
         assertEquals(
-                "- Animals\n" +
-                        "  - Mammals\n" +
-                        "    - Cats",
+                "- Animals\n"
+                        + "  - Mammals\n"
+                        + "    - Cats",
                 list.toMarkdown()
         );
     }
@@ -121,9 +121,9 @@ class ListMarkdownTest {
                 .build();
 
         assertEquals(
-                "3. First\n" +
-                        "   5. Nested first\n" +
-                        "   6. Nested second",
+                "3. First\n"
+                        + "   5. Nested first\n"
+                        + "   6. Nested second",
                 list.toMarkdown()
         );
     }
@@ -136,8 +136,8 @@ class ListMarkdownTest {
                 .build();
 
         assertEquals(
-                "- Hello World\n" +
-                        "  This is an additional line",
+                "- Hello World\n"
+                        + "  This is an additional line",
                 list.toMarkdown()
         );
     }
@@ -150,8 +150,8 @@ class ListMarkdownTest {
                 .build();
 
         assertEquals(
-                "- Hello World\n" +
-                        "  *Important*",
+                "- Hello World\n"
+                        + "  *Important*",
                 list.toMarkdown()
         );
     }

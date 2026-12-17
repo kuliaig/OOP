@@ -36,9 +36,9 @@ class TaskTest {
                 .build();
 
         assertEquals(
-                "- [ ] Buy milk\n" +
-                        "- [x] Walk dog\n" +
-                        "- [ ] Sleep",
+                "- [ ] Buy milk\n"
+                        + "- [x] Walk dog\n"
+                        + "- [ ] Sleep",
                 task.toMarkdown()
         );
     }
@@ -64,10 +64,10 @@ class TaskTest {
                 .build();
 
         assertEquals(
-                "- [ ] Parent\n" +
-                        "  - [ ] Child\n" +
-                        "  - [x] Checked child\n" +
-                        "- [ ] Second parent",
+                "- [ ] Parent\n"
+                        + "  - [ ] Child\n"
+                        + "  - [x] Checked child\n"
+                        + "- [ ] Second parent",
                 task.toMarkdown()
         );
     }
@@ -86,10 +86,10 @@ class TaskTest {
                 .build();
 
         assertEquals(
-                "- [ ] A\n" +
-                        "  - [ ] B\n" +
-                        "    - [ ] C\n" +
-                        "- [ ] D",
+                "- [ ] A\n"
+                        + "  - [ ] B\n"
+                        + "    - [ ] C\n"
+                        + "- [ ] D",
                 task.toMarkdown()
         );
     }
@@ -102,8 +102,8 @@ class TaskTest {
                 .build();
 
         assertEquals(
-                "- [ ] Buy milk\n" +
-                        "  Important",
+                "- [ ] Buy milk\n"
+                        + "  Important",
                 task.toMarkdown()
         );
     }
