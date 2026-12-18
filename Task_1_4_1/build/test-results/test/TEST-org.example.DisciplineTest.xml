@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.DisciplineTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-02T11:08:02.188Z" hostname="COFFEECOW" time="0.012">
+  <properties/>
+  <testcase name="testReplaceAttemptInSameSemester()" classname="org.example.DisciplineTest" time="0.002"/>
+  <testcase name="testAttemptsForDifferentSemesters()" classname="org.example.DisciplineTest" time="0.001"/>
+  <testcase name="testAddAttempt()" classname="org.example.DisciplineTest" time="0.002"/>
+  <testcase name="testDisciplineName()" classname="org.example.DisciplineTest" time="0.001"/>
+  <testcase name="testAttemptFromFutureSemester()" classname="org.example.DisciplineTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
